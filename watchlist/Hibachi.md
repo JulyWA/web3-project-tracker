@@ -366,6 +366,9 @@ Dragonfly 和 Electric Capital 都是加密原生一线/强二线机构，对 De
 <!-- watchlist-slug: discord:1574552875151917176 -->
 - 2026-11-24 | [Discord] `discord:1574552875151917176` | [Hibachi NFT 迁移领取已开启](https://discord.com/channels/1255984162004013066/1278139081603153940/1574552875151917176) | Legendary 25 与 Hidden 225 已迁移至 Ethereum，持有者需在官方 Modularium 领取；官方未给截止时间。
 
+<!-- watchlist-slug: discord:1577000839384666273 -->
+- 2026-12-01 | [Discord] `discord:1577000839384666273` | [积分不再按 1:1 映射代币](https://discord.com/channels/1255984162004013066/1278139081603153940/1577000839384666273) | 官方确认 points 不会 1:1 兑换代币，分配将综合持有时间和手续费，完整 tokenomics 待发布
+
 ## 相关
 
 - [[Web3项目研究]]

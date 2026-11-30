@@ -626,6 +626,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2125726238115307631 -->
 - 2026-11-26 | [Twitter] `tweet:2125726238115307631` | [Zerion API 接入 Arc 应用开发](https://x.com/arc/status/2125726238115307631) | 开发者可接入 Zerion API 展示代币余额、交易历史与组合图表，无需自建索引；开放额度、费用和时效未披露。
 
+<!-- watchlist-slug: tweet:2127455530163794193 -->
+- 2026-12-01 | [Twitter] `tweet:2127455530163794193` | [Gauntlet × Veda USDC Earn Vault 已上线](https://x.com/arc/status/2127455530163794193) | Arc Portal 的 USDC Earn Vault 已上线，官方页面显示约 3.6% APY、约 $25.9M 存款
+
 ## 相关
 
 - [[Web3项目研究]]
