@@ -29,6 +29,14 @@ PERPTools 整合 AI 交易 agent + perp DEX + prediction markets，依托 DEXToo
 
 ## 4. 每周跟踪记录
 
+### 2026-11-30
+<!-- watchlist-slug: activity:perptools:nucleus-50k-tools-leaderboard -->
+- PERPTools 在 Nucleus 开放 Contribution Leaderboard：2026-11-24 14:00 UTC 至 2026-12-22 14:00 UTC，前 300 名共享 $50,000 `$TOOLS`。参与者需发布提及 `@perptools` 的原创帖；每个活动周最多计 5 帖，总计最多 20 帖，个人交易量与邀请交易量按 1:1 合成后影响最高 3 倍的内容分乘数。[Nucleus 官方页](https://nucleus.codes/opportunities/perptools/) · [上线公告](https://x.com/NucleusCodes/status/2125218561878634557) · [PERPTools 官方转发](https://x.com/PERPTools/status/2125241047064473603)
+- 判断：达到升级候选。该活动有明确官方入口、固定奖池、资格排名和截止时间；请 July 决定是否升级正式 Watchlist 并投入内容/交易资源。
+- 风险：内容评分含质量、互动质量和真实性判断，并不只看发文数量；交易量乘数会放大排名差距；官方页未披露 `$TOOLS` 的具体发放与解锁细则。
+- LayerZero ATLAS 迁移仍停留在“11 月 30 日计划上线”，截至本次复盘未见 PERPTools 发布实际切换完成公告；Nucleus 也要求在项目确认前按计划日期描述。交易前仍需先核对 App 状态。
+- 数据质量：探测可用率 50%，博客、Telegram、Discord 未配置；官网、官推和 GitHub 正常。
+
 ### 2026-11-23
 <!-- watchlist-slug: product:perptools:layerzero-atlas-nov30 -->
 - PERPTools 与 LayerZero 官方同步宣布，永续交易将独家迁移至 LayerZero ATLAS，11 月 30 日随 Zero 主网首批上线；官方称订单执行低于 1 毫秒，并可承接 DEXTools 的 3,000 万以上交易用户。[PERPTools 公告](https://x.com/PERPTools/status/2123418023277268994) · [LayerZero 公告](https://x.com/LayerZero_Core/status/2123419805634248903)

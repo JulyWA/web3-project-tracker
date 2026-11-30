@@ -29,6 +29,13 @@ Hack VC 领投 $12M 种子（顶级机构+顶级金额+Nomad/Pi 跟投）是本�
 
 ## 4. 每周跟踪记录
 
+### 2026-11-30
+<!-- watchlist-slug: tweet:2125546085481578605 -->
+- 官方公布通用抓取能力的 sim-to-real 新结果：仿真成功率约 70–80%，真机成功率约 75%，未见物体约 45%；团队称已明显缩小仿真与真机差距，并计划继续扩大数据、算力与在线强化学习。[官方进展帖](https://x.com/AxisRobotics/status/2125546085481578605) · [完整技术文章](https://axisrobotics.ai/blogs/blog/close-every-loop)
+- 本周没有新增空投资格、奖励比例或领取规则。技术进展提高任务与数据资产的价值，但不改变当前按单任务实际收益评估投入的判断。
+- 判断：维持 P1。可继续观察新任务难度和真机泛化是否提高贡献效率，暂不扩量。
+- 数据质量：探测可用率 67%，官网、官推、博客和 GitHub 正常；Telegram 与 Discord 未配置。
+
 ### 2026-11-23
 <!-- watchlist-slug: product:axis-robotics:skills-atlas -->
 - 官方发布 AXIS Skills Atlas，把 11,199 个真实机器人操作任务和 14.6 TB 开放数据按技能、机器人形态与难度组织，并开放任务检索和 CSV 导出。[Skills Atlas](https://skills.axisrobotics.ai/) · [官方发布](https://x.com/AxisRobotics/status/2122963113419133010)

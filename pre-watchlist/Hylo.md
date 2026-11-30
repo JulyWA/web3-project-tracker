@@ -29,6 +29,13 @@ Hylo 是 **Solana 上杠杆稳定币 yield 协议**，Solana Ventures 二次加�
 
 ## 4. 每周跟踪记录
 
+### 2026-11-30
+<!-- watchlist-slug: product:hylo:xonyc-xield-launch -->
+- Hylo 与 OnRe 上线首个 xYIELD 产品 xONYC：以单一代币提供约 3 倍 ONyc 再保险收益敞口，由 Hylo 自动管理杠杆和再平衡。[OnRe 官方公告](https://x.com/onrefinance/status/2124961154082701497) · [Hylo 官方产品帖](https://x.com/hylo_so/status/2124958683620692213)
+- 截至本次复盘，官方 XP 产品表仍未列出 xONYC，因此不能据第三方宣传认定 xONYC 会累积 XP；本周也没有 XP 兑换、空投或 TGE 新规则。
+- 判断：维持 P1。产品线扩展到收益型杠杆资产，但仍按“已有产品、无明确代币映射”处理，暂不需要新增资金操作。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推探测成功，官网返回 429 仍属反爬拦截。
+
 ### 2026-11-23
 - 本周没有新增可参与入口、积分资格或代币状态变化。官方近 7 天提到 xYield 预告、Mythos 5.2 安全审查（未发现 critical/high/medium 问题）及日常产品数据；XP 文档仍未给出赛季编号、截止时间或兑换承诺。[xYield 预告](https://x.com/hylo_so/status/2124228350965326319) · [安全审查](https://x.com/hylo_so/status/2123807317816750286)
 - 判断：维持 P1。XP 仍可持续累积，但当前没有需要新增资金或调整仓位的决定；继续等待 XP 兑换或空投规则。

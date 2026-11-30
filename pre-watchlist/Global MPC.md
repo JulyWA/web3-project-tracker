@@ -28,3 +28,9 @@ Global MPC 是面向矿业资产的数据、验证与链上登记 RWA 基础设�
 | 2026-11-23 | 新建 pre-watchlist 项目页 | active | 通过 pre-watchlist upsert/intake 首次加入或更新 |
 
 ## 4. 每周跟踪记录
+
+### 2026-11-30
+- 官方 X 称生态已有超过 100 万笔索引合约交易，并公布 CertiK 风险评级 A、BNB Chain RWA 项目排名第 7；这些是生态与安全背书增量，未带来 `$MPC` tokenomics、分配资格或 TGE 日期变化。[交易里程碑](https://x.com/MPC_RWA_Global/status/2127087190417297696) · [CertiK 评级帖](https://x.com/MPC_RWA_Global/status/2125480615986286803)
+- Global MPC 支持的 Real World Mining Hackathon 于 12 月 1 日截止报名，但决赛地点在乌兰巴托且属于线下活动，按既定硬过滤不进入周报推送。
+- 判断：维持 P2。MPC Unity 的签到与 quests 仍可零资金参与，但 Crew 与 `$MPC` 的分配关系仍未确认，暂不升级或投入资金。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推正常。
