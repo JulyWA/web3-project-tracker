@@ -629,6 +629,13 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2127455530163794193 -->
 - 2026-12-01 | [Twitter] `tweet:2127455530163794193` | [Gauntlet × Veda USDC Earn Vault 已上线](https://x.com/arc/status/2127455530163794193) | Arc Portal 的 USDC Earn Vault 已上线，官方页面显示约 3.6% APY、约 $25.9M 存款
 
+<!-- watchlist-slug: tweet:2127855262371340441 -->
+- 2026-12-02 | [Twitter] `tweet:2127855262371340441` | [开源 Neobank 示例应用上线 Testnet](https://x.com/arc/status/2127855262371340441) | Arcbeat Neobank 示例组合 App Kits、ZeroDev 智能账户、passkey 登录、稳定币支付、USDC/EURC 兑换与跨链桥；适合开发者跑通最小版本
+<!-- watchlist-slug: tweet:2127874860487696560 -->
+- 2026-12-02 | [Twitter] `tweet:2127874860487696560` | [GetLiquid 接入 Earn Kit，闲置 USDC 进入私募信贷循环](https://x.com/arc/status/2127874860487696560) | 资本提供方可在两笔私募信贷交易间使用闲置 USDC；APY、额度、准入与普通用户开放时间未披露，存在房地产信贷、流动性与合约风险
+<!-- watchlist-slug: tweet:2127822439745040820 -->
+- 2026-12-02 | [Twitter] `tweet:2127822439745040820` | [Paribu 与 Circle 探讨 Arc 产品、RWA 代币化和机构托管](https://x.com/arc/status/2127822439745040820) | Paribu 已支持 Arc USDC 充提；MOU 探索 Arc 产品、RWA 代币化与机构托管，尚无具体产品、上线时间或散户入口
+
 ## 相关
 
 - [[Web3项目研究]]
