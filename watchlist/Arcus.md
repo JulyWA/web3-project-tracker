@@ -110,3 +110,8 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-11-26 | [Twitter] `tweet:2125683405786591586` | [Season 1 第 8 周发放 25 万积分](https://x.com/arcus_xyz/status/2125683405786591586) | 第 8 周分配 250,000 积分，可查看积分与排名；每周三 3PM ET 发放，积分未获代币承诺。
 <!-- watchlist-slug: discord:1575292508915892303 -->
 - 2026-11-26 | [Discord] `discord:1575292508915892303` | [Advanced 新增 Scale 与 Chase 订单](https://discord.com/channels/1499372212585627739/1499427697003204809/1575292508915892303) | Scale 可批量铺设 2–100 档限价单，Chase 自动改价但依赖浏览器标签页；两者均不支持 TP/SL。
+
+<!-- watchlist-slug: tweet:2128222278366482817 -->
+- 2026-12-03 | [Twitter] `tweet:2128222278366482817` | [Season 1 第 9 周发放 25 万积分](https://x.com/arcus_xyz/status/2128222278366482817) | 本周交易量 14.3 亿美元、平均未平仓 7560 万美元；积分每周三 3PM ET 发放，未承诺兑换代币。
+<!-- watchlist-slug: discord:1577792052266008718 -->
+- 2026-12-03 | [Discord] `discord:1577792052266008718` | [ANT-USD 启动手续费优惠将于 12 月 3 日结束](https://discord.com/channels/1499372212585627739/1499427697003204809/1577792052266008718) | 不早于 12 月 3 日 12:00 ET 恢复标准费率；75% taker 折扣及正费档 0 bps maker 费率结束，返佣档不变。
