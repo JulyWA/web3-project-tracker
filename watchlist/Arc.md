@@ -636,6 +636,11 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2127822439745040820 -->
 - 2026-12-02 | [Twitter] `tweet:2127822439745040820` | [Paribu 与 Circle 探讨 Arc 产品、RWA 代币化和机构托管](https://x.com/arc/status/2127822439745040820) | Paribu 已支持 Arc USDC 充提；MOU 探索 Arc 产品、RWA 代币化与机构托管，尚无具体产品、上线时间或散户入口
 
+<!-- watchlist-slug: tweet:2128601979169726528 -->
+- 2026-12-04 | [Twitter] `tweet:2128601979169726528` | [主网支持 SLH-DSA-SHA2-128s 链上验证](https://x.com/arc/status/2128601979169726528) | 开发者可评估后量子签名与 ECDSA 并行兼容；当前交易签名仍为 ECDSA，最终方案待定
+<!-- watchlist-slug: tweet:2128583913673220142 -->
+- 2026-12-04 | [Twitter] `tweet:2128583913673220142` | [CCTP 跨链 USDC 与 Data Streams 接入讲解](https://x.com/arc/status/2128583913673220142) | 官方演示在测试环境验证跨链 USDC 与实时定价数据链路
+
 ## 相关
 
 - [[Web3项目研究]]
