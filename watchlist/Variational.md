@@ -259,3 +259,8 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 - 2026-12-02 | [Twitter] `tweet:2127836109665353740` | [VAR 空投条款与登记入口上线](https://x.com/variational_io/status/2127836109665353740) | 可分 TGE 时与 TGE 后两波领取；最终登记截止 2027-02-27 00:00 UTC；Genesis 32%、生态储备 18%、团队与投资人 50%；首轮 cutoff、TGE 日期与代币总量待确认
 <!-- watchlist-slug: discord:1577394856131559567 -->
 - 2026-12-02 | [Discord] `discord:1577394856131559567` | [VAR 空投条款与登记入口上线（Discord 公告）](https://discord.com/channels/1196857788220067943/1196907421575164015/1577394856131559567) | 注册与签署开放至 2027-02-27 00:00 UTC；未完成签署将失去代币配额；首轮 cutoff 与完整 tokenomics 后续公布
+
+<!-- watchlist-slug: tweet:2128645309886877919 -->
+- 2026-12-07 | [Twitter] `tweet:2128645309886877919` | [Omni points week 51 distribution](https://x.com/variational_io/status/2128645309886877919) | 第 51 周向 29,079 个账户发放 150,000 积分；未披露新的资格或兑换规则。
+<!-- watchlist-slug: tweet:2129214259079036968 -->
+- 2026-12-07 | [Twitter] `tweet:2129214259079036968` | [Variational treasury crosses $15M USDC](https://x.com/variational_io/status/2129214259079036968) | 项目金库 USDC 规模超过 1,500 万美元，12 月 3 日单日增加超过 20 万美元；不等同于协议 TVL。

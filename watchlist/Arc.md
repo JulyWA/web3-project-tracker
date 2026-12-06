@@ -641,6 +641,11 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2128583913673220142 -->
 - 2026-12-04 | [Twitter] `tweet:2128583913673220142` | [CCTP 跨链 USDC 与 Data Streams 接入讲解](https://x.com/arc/status/2128583913673220142) | 官方演示在测试环境验证跨链 USDC 与实时定价数据链路
 
+<!-- watchlist-slug: tweet:2128897127317184848 -->
+- 2026-12-07 | [Twitter] `tweet:2128897127317184848` | [Arc x Uniswap: Liquidity for Stock Tokens, FX, cirBTC and Payments](https://x.com/arc/status/2128897127317184848) | 12 月 11 日 10:00 ET 线上直播，Arc House 免费注册；新加坡时间 23:00。
+<!-- watchlist-slug: release:arc-node@v0.9.0 -->
+- 2026-12-07 | [GitHub] `release:arc-node@v0.9.0` | [Arc Node v0.9.0 (Zero9)](https://github.com/circlefin/arc-node/releases/tag/v0.9.0) | Zero9 硬分叉计划测试网 12 月 7 日、主网 12 月 15 日 23:00 SGT 激活；节点运营者需按期升级。
+
 ## 相关
 
 - [[Web3项目研究]]

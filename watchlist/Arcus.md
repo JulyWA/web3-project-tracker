@@ -115,3 +115,6 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-12-03 | [Twitter] `tweet:2128222278366482817` | [Season 1 第 9 周发放 25 万积分](https://x.com/arcus_xyz/status/2128222278366482817) | 本周交易量 14.3 亿美元、平均未平仓 7560 万美元；积分每周三 3PM ET 发放，未承诺兑换代币。
 <!-- watchlist-slug: discord:1577792052266008718 -->
 - 2026-12-03 | [Discord] `discord:1577792052266008718` | [ANT-USD 启动手续费优惠将于 12 月 3 日结束](https://discord.com/channels/1499372212585627739/1499427697003204809/1577792052266008718) | 不早于 12 月 3 日 12:00 ET 恢复标准费率；75% taker 折扣及正费档 0 bps maker 费率结束，返佣档不变。
+
+<!-- watchlist-slug: tweet:2128818524940652807 -->
+- 2026-12-07 | [Twitter] `tweet:2128818524940652807` | [Scale and Chase orders are live on Arcus perps](https://x.com/arcus_xyz/status/2128818524940652807) | Scale 与 Chase 高级订单已在 Web App 上线，支持分批限价与 post-only 追价。
