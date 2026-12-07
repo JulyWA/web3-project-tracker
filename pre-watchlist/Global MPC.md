@@ -29,6 +29,14 @@ Global MPC 是面向矿业资产的数据、验证与链上登记 RWA 基础设�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-07
+<!-- watchlist-slug: activity:global-mpc:ambassador-program-phase-2 -->
+- Global MPC Ambassador Program Phase 2 已开放注册，参与者需完成挑战、制作内容、参与社区并冲击排行榜，总奖励为 $1,000；官方帖未写明截止日期。[Phase 2 官方公告](https://x.com/MPC_RWA_Global/status/2128456966469042650)
+- 判断：达到升级候选。该活动有实时注册入口、明确奖励和贡献要求，符合“带奖励 campaign”的行动窗口；但奖池较小且未说明奖励代币，需 July 决定是否投入内容/社区执行。
+- 风险：活动奖励与 `$MPC` pre-TGE 分配之间的关系未披露；报名入口通过官方 Telegram 社区链接跳转，参与前需再次核对链接和活动细则。
+- 本周其余官方内容主要为线下活动、AMA、电视访谈和生态曝光，按硬过滤不进入周报信号。[官网](https://www.globalmpc.tech/)
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推探测成功。
+
 ### 2026-11-30
 - 官方 X 称生态已有超过 100 万笔索引合约交易，并公布 CertiK 风险评级 A、BNB Chain RWA 项目排名第 7；这些是生态与安全背书增量，未带来 `$MPC` tokenomics、分配资格或 TGE 日期变化。[交易里程碑](https://x.com/MPC_RWA_Global/status/2127087190417297696) · [CertiK 评级帖](https://x.com/MPC_RWA_Global/status/2125480615986286803)
 - Global MPC 支持的 Real World Mining Hackathon 于 12 月 1 日截止报名，但决赛地点在乌兰巴托且属于线下活动，按既定硬过滤不进入周报推送。

@@ -29,6 +29,13 @@ Hylo 是 **Solana 上杠杆稳定币 yield 协议**，Solana Ventures 二次加�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-07
+<!-- watchlist-slug: product:hylo:exponent-market-maturities -->
+- Hylo markets 在 Exponent Finance 新增到期档位；同时官方称 xONYC 提供约 27% APY，截至 12 月 4 日剩余铸造额度约 12%，12 月 5 日已接近满额。[新到期档位](https://x.com/hylo_so/status/2128234925505548646) · [xONYC 额度与收益](https://x.com/hylo_so/status/2128855593213464640)
+- XP 文档仍只说明按持有产品累积，未确认 xONYC 是否纳入 XP 表，也未承诺 XP 与代币、空投或兑换比例的关系。[XP System](https://docs.hylo.so/product-guide/xp-system)
+- 判断：维持 P1。产品需求和新期限结构值得跟踪，但本周没有新的资格或兑换规则，暂不因额度临近售罄而追加资金。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推探测成功。
+
 ### 2026-11-30
 <!-- watchlist-slug: product:hylo:xonyc-xield-launch -->
 - Hylo 与 OnRe 上线首个 xYIELD 产品 xONYC：以单一代币提供约 3 倍 ONyc 再保险收益敞口，由 Hylo 自动管理杠杆和再平衡。[OnRe 官方公告](https://x.com/onrefinance/status/2124961154082701497) · [Hylo 官方产品帖](https://x.com/hylo_so/status/2124958683620692213)

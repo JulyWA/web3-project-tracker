@@ -29,6 +29,11 @@ Hack VC 领投 $12M 种子（顶级机构+顶级金额+Nomad/Pi 跟投）是本�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-07
+- 官方于 12 月 1 日发布 November Wrapped，回顾本月已发生的任务缩量、Skills Atlas、验证轨迹直接发放 AXIS、首笔 $150K 回购和 HTX staking 等内容；本周未见新的空投资格、奖励比例、领取规则或产品入口变化。[November Wrapped](https://axisrobotics.ai/blogs/blog/axis-november-wrapped-closing-the-loop)
+- 判断：维持 P1。月度总结确认“真实人类演示 + 验证后直接奖励 AXIS”的主线，但内容均属既有进展；继续按单任务耗时与实际 AXIS 收益评估是否扩量。
+- 数据质量：探测可用率 67%，官网、官推、博客和 GitHub 正常；Telegram 与 Discord 未配置。
+
 ### 2026-11-30
 <!-- watchlist-slug: tweet:2125546085481578605 -->
 - 官方公布通用抓取能力的 sim-to-real 新结果：仿真成功率约 70–80%，真机成功率约 75%，未见物体约 45%；团队称已明显缩小仿真与真机差距，并计划继续扩大数据、算力与在线强化学习。[官方进展帖](https://x.com/AxisRobotics/status/2125546085481578605) · [完整技术文章](https://axisrobotics.ai/blogs/blog/close-every-loop)

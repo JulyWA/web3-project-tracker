@@ -29,6 +29,15 @@ PERPTools 整合 AI 交易 agent + perp DEX + prediction markets，依托 DEXToo
 
 ## 4. 每周跟踪记录
 
+### 2026-12-07
+<!-- watchlist-slug: product:perptools:cardano-support -->
+<!-- watchlist-slug: product:perptools:silentswap-private-trade -->
+- PERPTools 新增 Cardano 支持，可交易 ADA 并使用最高 10 倍杠杆。[Cardano 上线](https://x.com/PERPTools/status/2128483548537770459)
+- 现货新增经 SilentSwap 执行的下单方式，用于降低交易与钱包地址之间的直接链上关联。[官方说明](https://x.com/PERPTools/status/2127782092822249534)
+- LayerZero 于 12 月 4 日宣布 ATLAS 正式上线，并把 PERPTools 列为已上线交易场所；但 PERPTools 本周没有单独发布迁移完成说明。此前的“计划 11 月 30 日迁移”已经作为旧信号记录，本次不重复当作新信号，交易前仍需以 App 当前状态为准。[LayerZero ATLAS 上线](https://x.com/LayerZero_Core/status/2128823586773467516)
+- 判断：维持 P1。Cardano 和新的现货执行方式扩展了可用场景，但没有新增积分倍率、空投资格或 TGE 日期；继续观察 Season 2 与 ATLAS 上线后的实际执行状态。
+- 数据质量：探测可用率 50%，博客、Telegram、Discord 未配置；官网、官推和 GitHub 正常。
+
 ### 2026-11-30
 <!-- watchlist-slug: activity:perptools:nucleus-50k-tools-leaderboard -->
 - PERPTools 在 Nucleus 开放 Contribution Leaderboard：2026-11-24 14:00 UTC 至 2026-12-22 14:00 UTC，前 300 名共享 $50,000 `$TOOLS`。参与者需发布提及 `@perptools` 的原创帖；每个活动周最多计 5 帖，总计最多 20 帖，个人交易量与邀请交易量按 1:1 合成后影响最高 3 倍的内容分乘数。[Nucleus 官方页](https://nucleus.codes/opportunities/perptools/) · [上线公告](https://x.com/NucleusCodes/status/2125218561878634557) · [PERPTools 官方转发](https://x.com/PERPTools/status/2125241047064473603)
