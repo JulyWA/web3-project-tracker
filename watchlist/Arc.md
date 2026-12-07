@@ -646,6 +646,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: release:arc-node@v0.9.0 -->
 - 2026-12-07 | [GitHub] `release:arc-node@v0.9.0` | [Arc Node v0.9.0 (Zero9)](https://github.com/circlefin/arc-node/releases/tag/v0.9.0) | Zero9 硬分叉计划测试网 12 月 7 日、主网 12 月 15 日 23:00 SGT 激活；节点运营者需按期升级。
 
+<!-- watchlist-slug: tweet:2130001273546305595 -->
+- 2026-12-08 | [Twitter] `tweet:2130001273546305595` | [Arc Studio 可用 ChatGPT 账号登录并生成全栈链上应用](https://x.com/arc/status/2130001273546305595) | 开发者可用 ChatGPT 账号注册或登录，从提示词生成前端 UI 与智能合约；官方未说明额度、开放地区或奖励。
+
 ## 相关
 
 - [[Web3项目研究]]

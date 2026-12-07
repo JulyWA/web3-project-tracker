@@ -264,3 +264,6 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 - 2026-12-07 | [Twitter] `tweet:2128645309886877919` | [Omni points week 51 distribution](https://x.com/variational_io/status/2128645309886877919) | 第 51 周向 29,079 个账户发放 150,000 积分；未披露新的资格或兑换规则。
 <!-- watchlist-slug: tweet:2129214259079036968 -->
 - 2026-12-07 | [Twitter] `tweet:2129214259079036968` | [Variational treasury crosses $15M USDC](https://x.com/variational_io/status/2129214259079036968) | 项目金库 USDC 规模超过 1,500 万美元，12 月 3 日单日增加超过 20 万美元；不等同于协议 TVL。
+
+<!-- watchlist-slug: tweet:2129941924304015528 -->
+- 2026-12-08 | [Twitter] `tweet:2129941924304015528` | [Omni 上线首个 EURUSD FX swap](https://x.com/variational_io/status/2129941924304015528) | EURUSD 支持零手续费、最高 50 倍杠杆与 TradFi 流动性；属于产品覆盖扩展，不等同积分或空投规则变化。

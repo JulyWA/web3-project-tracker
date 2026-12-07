@@ -118,3 +118,6 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 
 <!-- watchlist-slug: tweet:2128818524940652807 -->
 - 2026-12-07 | [Twitter] `tweet:2128818524940652807` | [Scale and Chase orders are live on Arcus perps](https://x.com/arcus_xyz/status/2128818524940652807) | Scale 与 Chase 高级订单已在 Web App 上线，支持分批限价与 post-only 追价。
+
+<!-- watchlist-slug: blog:/blog/real-world-rewards-rwa-trading-competition -->
+- 2026-12-08 | [Blog] `blog:/blog/real-world-rewards-rwa-trading-competition` | [RWA 永续交易赛开放，奖池 $20,000 + 20,000 Arcus Points](https://arcus.xyz/blog/real-world-rewards-rwa-trading-competition) | PnL 前 10 或 taker volume 前 5 可获奖，所有排名需至少 $100,000 taker volume；截止 2026-12-21 23:59 UTC，奖励 12 月 30 日发放。
