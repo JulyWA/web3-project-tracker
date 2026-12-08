@@ -267,3 +267,8 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 
 <!-- watchlist-slug: tweet:2129941924304015528 -->
 - 2026-12-08 | [Twitter] `tweet:2129941924304015528` | [Omni 上线首个 EURUSD FX swap](https://x.com/variational_io/status/2129941924304015528) | EURUSD 支持零手续费、最高 50 倍杠杆与 TradFi 流动性；属于产品覆盖扩展，不等同积分或空投规则变化。
+
+<!-- watchlist-slug: tweet:2130364487375138896 -->
+- 2026-12-09 | [Twitter] `tweet:2130364487375138896` | [EQT 永续市场上线](https://x.com/variational_io/status/2130364487375138896) | Omni 新增 EQT 美股永续，零手续费、最高 20 倍杠杆；需确认地区限制并计入保证金与清算风险。
+<!-- watchlist-slug: tweet:2130328572799889731 -->
+- 2026-12-09 | [Twitter] `tweet:2130328572799889731` | [OXY 永续市场上线](https://x.com/variational_io/status/2130328572799889731) | Omni 新增 OXY 美股永续，零手续费、最高 20 倍杠杆；需确认地区限制并计入保证金与清算风险。

@@ -121,3 +121,6 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 
 <!-- watchlist-slug: blog:/blog/real-world-rewards-rwa-trading-competition -->
 - 2026-12-08 | [Blog] `blog:/blog/real-world-rewards-rwa-trading-competition` | [RWA 永续交易赛开放，奖池 $20,000 + 20,000 Arcus Points](https://arcus.xyz/blog/real-world-rewards-rwa-trading-competition) | PnL 前 10 或 taker volume 前 5 可获奖，所有排名需至少 $100,000 taker volume；截止 2026-12-21 23:59 UTC，奖励 12 月 30 日发放。
+
+<!-- watchlist-slug: tweet:2130395087750266985 -->
+- 2026-12-09 | [Twitter] `tweet:2130395087750266985` | [Multi-Asset Collateral 上调 LTV，清算费降至 0.5%](https://x.com/arcus_xyz/status/2130395087750266985) | 初始 LTV 50%→75%，维持 LTV 60%→85%，清算费 1%→0.5%；提高抵押资金效率并降低清算成本。
