@@ -649,6 +649,11 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2130001273546305595 -->
 - 2026-12-08 | [Twitter] `tweet:2130001273546305595` | [Arc Studio 可用 ChatGPT 账号登录并生成全栈链上应用](https://x.com/arc/status/2130001273546305595) | 开发者可用 ChatGPT 账号注册或登录，从提示词生成前端 UI 与智能合约；官方未说明额度、开放地区或奖励。
 
+<!-- watchlist-slug: tweet:2130710272474300737 -->
+- 2026-12-10 | [Twitter] `tweet:2130710272474300737` | [发布 Arc Asset Issuer 测试网开发样例](https://x.com/arc/status/2130710272474300737) | 开发者可在 Arc Testnet 发行代币、增发供应，并通过 CCTP 跨链部署与回传；需 Node.js 22、Docker、浏览器钱包及测试网 USDC。仅限测试网，5 条目标测试网原生部署尚未全部测试，RWA 信息为演示数据。
+<!-- watchlist-slug: tweet:2130724159127015809 -->
+- 2026-12-10 | [Twitter] `tweet:2130724159127015809` | [Morpho Midnight 在 Arc 上线](https://x.com/arc/status/2130724159127015809) | Fintechs 可在 Arc 上提供 USDC 固定利率、固定期限的 earn/borrow 产品；面向产品方，普通用户入口及具体 APY 未披露。
+
 ## 相关
 
 - [[Web3项目研究]]
