@@ -654,6 +654,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2130724159127015809 -->
 - 2026-12-10 | [Twitter] `tweet:2130724159127015809` | [Morpho Midnight 在 Arc 上线](https://x.com/arc/status/2130724159127015809) | Fintechs 可在 Arc 上提供 USDC 固定利率、固定期限的 earn/borrow 产品；面向产品方，普通用户入口及具体 APY 未披露。
 
+<!-- watchlist-slug: tweet:2131095304279843233 -->
+- 2026-12-11 | [Twitter] `tweet:2131095304279843233` | [Pulsar「Arc in Action」任务上线](https://x.com/arc/status/2131095304279843233) | 活动至2026-12-31，完成Arc问答并使用Pulsar卡消费满$50可激活返现加成；前1000名完成者获得加成，另有12月21日起的Extended交易赛。
+
 ## 相关
 
 - [[Web3项目研究]]
