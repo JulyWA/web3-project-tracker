@@ -272,3 +272,16 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 - 2026-12-09 | [Twitter] `tweet:2130364487375138896` | [EQT 永续市场上线](https://x.com/variational_io/status/2130364487375138896) | Omni 新增 EQT 美股永续，零手续费、最高 20 倍杠杆；需确认地区限制并计入保证金与清算风险。
 <!-- watchlist-slug: tweet:2130328572799889731 -->
 - 2026-12-09 | [Twitter] `tweet:2130328572799889731` | [OXY 永续市场上线](https://x.com/variational_io/status/2130328572799889731) | Omni 新增 OXY 美股永续，零手续费、最高 20 倍杠杆；需确认地区限制并计入保证金与清算风险。
+
+<!-- watchlist-slug: tweet:2131769809486713204 -->
+- 2026-12-14 | [Twitter] `tweet:2131769809486713204` | [onboarding 积分资格查询上线](https://x.com/variational_io/status/2131769809486713204) | 官方开放 trader rewards onboarding points 地址资格查询；具体截止日期未披露
+<!-- watchlist-slug: tweet:2131769797092520380 -->
+- 2026-12-14 | [Twitter] `tweet:2131769797092520380` | [onboarding 奖励发放数据更新](https://x.com/variational_io/status/2131769797092520380) | 已发放5万+ points 与5万美元+ USDC onboarding/referral rewards，1000+名合格交易者已加入
+<!-- watchlist-slug: tweet:2131179369322438825 -->
+- 2026-12-14 | [Twitter] `tweet:2131179369322438825` | [Omni第52周积分发放](https://x.com/variational_io/status/2131179369322438825) | 向28,243个账户发放150,000 points；未披露新的兑换或空投资格规则
+<!-- watchlist-slug: discord:1580738255480033391 -->
+- 2026-12-14 | [Discord] `discord:1580738255480033391` | [Omni第52周积分发放](https://discord.com/channels/1196857788220067943/1196907421575164015/1580738255480033391) | Discord同步确认第52周向28,243个账户发放150,000 points
+<!-- watchlist-slug: tweet:2131422342924681331 -->
+- 2026-12-14 | [Twitter] `tweet:2131422342924681331` | [双周更新：主网v0.42.2与产品指标](https://x.com/variational_io/status/2131422342924681331) | 移动端和API改进，单笔订单上限升至25；官方自报TVL 2.6062亿美元、双边OI 10.6亿美元、600个市场
+<!-- watchlist-slug: discord:1580977359396413620 -->
+- 2026-12-14 | [Discord] `discord:1580977359396413620` | [双周更新：主网v0.42.2与产品指标](https://discord.com/channels/1196857788220067943/1196907421575164015/1580977359396413620) | Discord同步双周更新，内容与官方推特一致；本次未新增积分或空投规则

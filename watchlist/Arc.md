@@ -657,6 +657,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2131095304279843233 -->
 - 2026-12-11 | [Twitter] `tweet:2131095304279843233` | [Pulsar「Arc in Action」任务上线](https://x.com/arc/status/2131095304279843233) | 活动至2026-12-31，完成Arc问答并使用Pulsar卡消费满$50可激活返现加成；前1000名完成者获得加成，另有12月21日起的Extended交易赛。
 
+<!-- watchlist-slug: tweet:2131304331462975961 -->
+- 2026-12-14 | [Twitter] `tweet:2131304331462975961` | [30日稳定币市值增量继续领跑](https://x.com/arc/status/2131304331462975961) | 官方转推 RWA Foundation/Token Terminal 数据：Arc 30天增加6.265亿美元，领先 Tempo 与 Aptos；市值增量不等同 TVL 或存款机会
+
 ## 相关
 
 - [[Web3项目研究]]
