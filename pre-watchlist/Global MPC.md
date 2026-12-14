@@ -29,6 +29,12 @@ Global MPC 是面向矿业资产的数据、验证与链上登记 RWA 基础设�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-14
+- Ambassador Program Phase 2 将于 12 月 15 日启动，奖励池为 1,000 USDT；该活动及注册入口已在 12 月 7 日记录，本周的倒计时属于同一活动的后续进展，不重复作为新信号。[启动倒计时](https://x.com/MPC_RWA_Global/status/2132241657806602304)
+- 官方本周再次确认 $MPC 尚未发行，任何当前流通的“官方代币”均为未授权；尚未公布 TGE 日期、空投资格或 Credit 到代币的转换关系。[Token 状态](https://x.com/MPC_RWA_Global/status/2131019443916705955)
+- 判断：维持 P1 和此前升级候选判断。若决定参与 Ambassador Phase 2，需在启动后核对内容、排行榜与发奖细则；不因倒计时重复创建新信号。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推探测成功。
+
 ### 2026-12-07
 <!-- watchlist-slug: activity:global-mpc:ambassador-program-phase-2 -->
 - Global MPC Ambassador Program Phase 2 已开放注册，参与者需完成挑战、制作内容、参与社区并冲击排行榜，总奖励为 $1,000；官方帖未写明截止日期。[Phase 2 官方公告](https://x.com/MPC_RWA_Global/status/2128456966469042650)

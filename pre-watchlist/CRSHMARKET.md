@@ -36,6 +36,11 @@ created: 2026-11-09
 
 ## 4. 每周跟踪记录
 
+### 2026-12-14
+- 官方近 7 天主要是社区互动和转发，未见新的 token、空投、积分兑换或奖励资格规则。V2 与 10 万用户里程碑均已在 12 月 7 日记录。
+- 判断：维持 P3，只监控官方空投消息、不参与；当前仍不投入 KYC 或资金。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推探测成功。
+
 ### 2026-12-07
 <!-- watchlist-slug: product:crshmarket:v2-launch -->
 - 官方于 12 月 3 日上线 CRSHMARKET V2，并在 12 月 4 日宣布用户数超过 10 万；公开内容没有说明新的 token、空投、积分兑换或奖励资格规则。[V2 上线](https://x.com/crshmarket/status/2128532605855498427) · [10 万用户](https://x.com/crshmarket/status/2128899612849344985)

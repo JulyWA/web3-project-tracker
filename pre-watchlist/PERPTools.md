@@ -29,6 +29,13 @@ PERPTools 整合 AI 交易 agent + perp DEX + prediction markets，依托 DEXToo
 
 ## 4. 每周跟踪记录
 
+### 2026-12-14
+<!-- watchlist-slug: activity:perptools:referral-commission-program -->
+- 官方 12 月 7 日上线推荐佣金计划：用户创建推荐链接并分享给交易者，可按推荐网络产生的交易活动获得佣金；官方帖未写截止日期、佣金比例或资格门槛。[推荐计划](https://x.com/PERPTools/status/2129942017199550721)
+- 官方 12 月 8 日新增 XLayer 原生代币市场，支持最高 10 倍杠杆；该更新扩展交易标的，但没有改变 Season 2 积分池或 TGE 条款。[XLayer 市场](https://x.com/PERPTools/status/2130320854743724072)
+- 判断：维持 P1。推荐计划是新的可参与入口，但缺少固定奖励与截止时间；此前钱包兼容和团队透明度顾虑仍在，本周不新增资金或脚本投入。
+- 数据质量：探测可用率 50%，博客、Telegram、Discord 未配置；官网、官推和 GitHub 正常。
+
 ### 2026-12-07
 <!-- watchlist-slug: product:perptools:cardano-support -->
 <!-- watchlist-slug: product:perptools:silentswap-private-trade -->

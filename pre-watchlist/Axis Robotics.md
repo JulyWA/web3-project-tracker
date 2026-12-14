@@ -29,6 +29,13 @@ Hack VC 领投 $12M 种子（顶级机构+顶级金额+Nomad/Pi 跟投）是本�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-14
+<!-- watchlist-slug: blog:/blogs/blog/the-frontier-labs-are-building-the-llm-the-brain -->
+- 官方 12 月 13 日发布新架构文章，确认 Axis 以 LLM 作为规划层，并自建可复用机器人技能、System 0 物理控制和评估层；System 0 在一个测试中把运动跟踪误差从约 6–7 mm 降至 1–2 mm，但官方注明结果仅适用于该测试环境，I2RT 实机任务仍在评估。[架构文章](https://axisrobotics.ai/blogs/blog/the-frontier-labs-are-building-the-llm-the-brain) · [System 0 说明](https://axisrobotics.ai/blogs/product/what-system-0-does-in-sim-to-real-transfer)
+- 本周未出现新的 Season 2 奖励比例、空投资格、领取规则或任务入口变化。技术进展继续提高数据与技能体系的可信度，但不改变按单任务耗时和 AXIS 实际收益评估投入的方式。
+- 判断：维持 P1。现有 Hub 奖励仍可参与，但本周没有扩量依据。
+- 数据质量：探测可用率 67%，官网、官推、博客和 GitHub 正常；Telegram 与 Discord 未配置。
+
 ### 2026-12-07
 - 官方于 12 月 1 日发布 November Wrapped，回顾本月已发生的任务缩量、Skills Atlas、验证轨迹直接发放 AXIS、首笔 $150K 回购和 HTX staking 等内容；本周未见新的空投资格、奖励比例、领取规则或产品入口变化。[November Wrapped](https://axisrobotics.ai/blogs/blog/axis-november-wrapped-closing-the-loop)
 - 判断：维持 P1。月度总结确认“真实人类演示 + 验证后直接奖励 AXIS”的主线，但内容均属既有进展；继续按单任务耗时与实际 AXIS 收益评估是否扩量。

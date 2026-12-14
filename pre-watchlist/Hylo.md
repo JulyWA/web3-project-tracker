@@ -29,6 +29,13 @@ Hylo 是 **Solana 上杠杆稳定币 yield 协议**，Solana Ventures 二次加�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-14
+<!-- watchlist-slug: risk:hylo:hylosol-rate-arbitrage-exploit -->
+- 12 月 11 日发生 hyloSOL 实时汇率与存储汇率偏差攻击，Earn Pool 中约 9,863,670 hyUSD 被销毁，协议随即紧急暂停。[初步事件报告](https://x.com/hylo_so/status/2131576253475946896)
+- 官方 12 月 13 日说明：xBTC、xHYPE、xZEC、xONYC 计划逐市场恢复；xSOL 仍需额外工程和安全检查，eHYUSD 需待团队与相关方批准受影响持有人处理方案后才会恢复。[市场状态与下一步](https://x.com/hylo_so/status/2132185322440315248)
+- 判断：建议暂停观察，等待修复完成、重新开放和安全复盘。暂停期间不应新增资金或继续按 XP 机会执行操作；是否恢复观察取决于协议重开及受影响持有人方案。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网返回 429 但站点在线，官推探测成功。
+
 ### 2026-12-07
 <!-- watchlist-slug: product:hylo:exponent-market-maturities -->
 - Hylo markets 在 Exponent Finance 新增到期档位；同时官方称 xONYC 提供约 27% APY，截至 12 月 4 日剩余铸造额度约 12%，12 月 5 日已接近满额。[新到期档位](https://x.com/hylo_so/status/2128234925505548646) · [xONYC 额度与收益](https://x.com/hylo_so/status/2128855593213464640)
