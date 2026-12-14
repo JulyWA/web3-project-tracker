@@ -129,3 +129,8 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-12-10 | [Twitter] `tweet:2130761136429465956` | [Season 1 Week 10 发放 250,000 积分](https://x.com/arcus_xyz/status/2130761136429465956) | 本周交易量 $2.04B、平均未平仓 $62.9M；积分每周三 15:00 ET 发放，可在积分页核对排名。积分未承诺兑换代币或空投。
 <!-- watchlist-slug: tweet:2130711285243515142 -->
 - 2026-12-10 | [Twitter] `tweet:2130711285243515142` | [12 月 17 日首次社区更新](https://x.com/arcus_xyz/status/2130711285243515142) | 创始人将披露关键指标、已构建内容和后续路线并实时问答；可报名并提交问题，活动为 12 月 17 日 10:00 ET（23:00 SGT），录播会后发布。
+
+<!-- watchlist-slug: tweet:2132485795789328526 -->
+- 2026-12-15 | [Twitter/Discord] `tweet:2132485795789328526` | [现实世界奖励排行榜进入最后窗口](https://x.com/arcus_xyz/status/2132485795789328526) | 官方称排行榜还剩 7 天，可查询当前排名并在剩余时间内提升名次；未披露精确截止时刻。
+<!-- watchlist-slug: tweet:2132520101576642805 -->
+- 2026-12-15 | [Twitter/Discord] `tweet:2132520101576642805` | [MetaMask Swaps 已接入 Arcus 路由](https://x.com/arcus_xyz/status/2132520101576642805) | MetaMask 扩展和移动端在支持地区可通过 Arcus RFQ 路由交易 250+ Robinhood Stock Tokens，Arcus 不收费用。
