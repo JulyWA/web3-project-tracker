@@ -134,3 +134,8 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-12-15 | [Twitter/Discord] `tweet:2132485795789328526` | [现实世界奖励排行榜进入最后窗口](https://x.com/arcus_xyz/status/2132485795789328526) | 官方称排行榜还剩 7 天，可查询当前排名并在剩余时间内提升名次；未披露精确截止时刻。
 <!-- watchlist-slug: tweet:2132520101576642805 -->
 - 2026-12-15 | [Twitter/Discord] `tweet:2132520101576642805` | [MetaMask Swaps 已接入 Arcus 路由](https://x.com/arcus_xyz/status/2132520101576642805) | MetaMask 扩展和移动端在支持地区可通过 Arcus RFQ 路由交易 250+ Robinhood Stock Tokens，Arcus 不收费用。
+
+<!-- watchlist-slug: blog:/blog/built-together-how-traders-like-you-are-shaping-arcus -->
+- 2026-12-16 | [Discord] `blog:/blog/built-together-how-traders-like-you-are-shaping-arcus` | [线上社区更新开放报名与提问](https://arcus.xyz/blog/built-together-how-traders-like-you-are-shaping-arcus) | 12 月 17 日 23:00 SGT 举行线上社区更新，名额有限，可通过官方表单报名并提交问题。
+<!-- watchlist-slug: tweet:2132921309135007854 -->
+- 2026-12-16 | [Twitter] `tweet:2132921309135007854` | [dYdX 提案 406 明确未来代币社区分配](https://x.com/epic_edge_/status/2132921309135007854) | 当前提案为 dYdX 社区预留未来 Arcus 代币总量 7.5%，后续获批可增至 15%；创始人称 Arcus 社区总体至少 25% 预计预留。

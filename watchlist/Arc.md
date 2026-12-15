@@ -663,6 +663,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2132476955715096742 -->
 - 2026-12-15 | [Twitter/Circle] `tweet:2132476955715096742` | [主网后量子验签上线，敏感密钥迁移目标定在 2027-03-31](https://x.com/arc/status/2132476955715096742) | Arc 主网已支持 SLH-DSA-SHA2-128s 验签并兼容标准签名；Circle 将敏感密钥加固目标定为 2027-03-31，原生交易签名和验证者共识升级仍待落地。
 
+<!-- watchlist-slug: tweet:2132858555862806679 -->
+- 2026-12-16 | [Twitter] `tweet:2132858555862806679` | [Arc Studio CLI 演示定时释放资金应用](https://x.com/arc/status/2132858555862806679) | 官方演示在 testnet 使用 Arc Studio CLI 从想法构建链上原型。
+
 ## 相关
 
 - [[Web3项目研究]]
