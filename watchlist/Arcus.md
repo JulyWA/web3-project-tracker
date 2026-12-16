@@ -139,3 +139,8 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-12-16 | [Discord] `blog:/blog/built-together-how-traders-like-you-are-shaping-arcus` | [线上社区更新开放报名与提问](https://arcus.xyz/blog/built-together-how-traders-like-you-are-shaping-arcus) | 12 月 17 日 23:00 SGT 举行线上社区更新，名额有限，可通过官方表单报名并提交问题。
 <!-- watchlist-slug: tweet:2132921309135007854 -->
 - 2026-12-16 | [Twitter] `tweet:2132921309135007854` | [dYdX 提案 406 明确未来代币社区分配](https://x.com/epic_edge_/status/2132921309135007854) | 当前提案为 dYdX 社区预留未来 Arcus 代币总量 7.5%，后续获批可增至 15%；创始人称 Arcus 社区总体至少 25% 预计预留。
+
+<!-- watchlist-slug: blog:/blog/options-are-live-on-arcus -->
+- 2026-12-17 | [Blog] `blog:/blog/options-are-live-on-arcus` | [Options Are Live on Arcus](https://arcus.xyz/blog/options-are-live-on-arcus) | 期权以邀请制 alpha 上线，可通过官方 Telegram 群申请扩充 beta 早期访问；完整开放预计 2027 年 Q1。
+<!-- watchlist-slug: blog:/blog/introducing-arcus-points -->
+- 2026-12-17 | [Blog] `blog:/blog/introducing-arcus-points` | [Announcing Arcus Points（12 月 16 日规则更新）](https://arcus.xyz/blog/introducing-arcus-points) | Points 推荐积分改为排名分层，第 12 周起提高加密永续权重；访问机制由白名单改为邀请码。
