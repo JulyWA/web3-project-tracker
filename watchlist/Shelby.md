@@ -184,6 +184,9 @@ updated: 2026-05-11
 <!-- watchlist-slug: blog:/news/from-testnet-to-private-beta -->
 - 2026-10-15 | [官方博客] `blog:/news/from-testnet-to-private-beta` | [From Testnet to Private Beta](https://shelby.xyz/news/from-testnet-to-private-beta) | 测试网走向生产环境
 
+<!-- watchlist-slug: discord:1583189968610660392 -->
+- 2026-12-18 | [Discord] `discord:1583189968610660392` | [Shelby Developer Private Beta](https://discord.com/channels/1385014051272265868/1385014051658141770/1583189968610660392) | Private Beta 向开发者社区开放，可自助创建免费账户；含 10 GiB 存储、每月 10 GiB 出站，无需银行卡且无期限，官方明确 Beta 使用不与奖励或空投挂钩
+
 ## 相关
 
 - [[Web3项目研究]]

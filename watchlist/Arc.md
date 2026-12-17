@@ -666,6 +666,13 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2132858555862806679 -->
 - 2026-12-16 | [Twitter] `tweet:2132858555862806679` | [Arc Studio CLI 演示定时释放资金应用](https://x.com/arc/status/2132858555862806679) | 官方演示在 testnet 使用 Arc Studio CLI 从想法构建链上原型。
 
+<!-- watchlist-slug: tweet:2133629744159834410 -->
+- 2026-12-18 | [Twitter] `tweet:2133629744159834410` | [Arc Asset Issuer sample app in Arc Studio](https://x.com/arc/status/2133629744159834410) | 开发者可在 Arc Studio 运行 Asset Issuer 示例应用，体验资产发行到跨链交互流程；示例环境不应部署真实资产
+<!-- watchlist-slug: tweet:2133638767093354874 -->
+- 2026-12-18 | [Twitter] `tweet:2133638767093354874` | [PQ Registry live on Arc](https://x.com/arc/status/2133638767093354874) | 钱包与托管团队可为现有地址登记抗量子公钥，无需转移资金；主要用于恢复流程与抗量子迁移的可审计记录
+<!-- watchlist-slug: tweet:2133653463678570546 -->
+- 2026-12-18 | [Twitter] `tweet:2133653463678570546` | [cirBTC borrowing reaches $150M on Arc](https://x.com/arc/status/2133653463678570546) | cirBTC 上线一周后，Morpho 上 USDC 借贷规模突破 $150M；Ledger Earn 用户可经 Galaxy 策展金库存入 USDC，官方未披露新 APY 或激励
+
 ## 相关
 
 - [[Web3项目研究]]
