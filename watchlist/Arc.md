@@ -673,6 +673,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2133653463678570546 -->
 - 2026-12-18 | [Twitter] `tweet:2133653463678570546` | [cirBTC borrowing reaches $150M on Arc](https://x.com/arc/status/2133653463678570546) | cirBTC 上线一周后，Morpho 上 USDC 借贷规模突破 $150M；Ledger Earn 用户可经 Galaxy 策展金库存入 USDC，官方未披露新 APY 或激励
 
+<!-- watchlist-slug: tweet:2134106446774374636 -->
+- 2026-12-21 | [Twitter] `tweet:2134106446774374636` | [x402 收款教程：在 Arc 接收 USDC 或 EURC](https://x.com/arc/status/2134106446774374636) | 官方教程说明 x402 按次付费、facilitator 对接、USDC/EURC 支持范围与账户制计费适用场景
+
 ## 相关
 
 - [[Web3项目研究]]

@@ -144,3 +144,8 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-12-17 | [Blog] `blog:/blog/options-are-live-on-arcus` | [Options Are Live on Arcus](https://arcus.xyz/blog/options-are-live-on-arcus) | 期权以邀请制 alpha 上线，可通过官方 Telegram 群申请扩充 beta 早期访问；完整开放预计 2027 年 Q1。
 <!-- watchlist-slug: blog:/blog/introducing-arcus-points -->
 - 2026-12-17 | [Blog] `blog:/blog/introducing-arcus-points` | [Announcing Arcus Points（12 月 16 日规则更新）](https://arcus.xyz/blog/introducing-arcus-points) | Points 推荐积分改为排名分层，第 12 周起提高加密永续权重；访问机制由白名单改为邀请码。
+
+<!-- watchlist-slug: tweet:2133953423527813268 -->
+- 2026-12-21 | [Twitter] `tweet:2133953423527813268` | [Real World Rewards 交易赛补全截止时间](https://x.com/arcus_xyz/status/2133953423527813268) | 活动截止 2026-12-21 23:59 UTC（新加坡时间 12-22 07:59），奖池 $20,000 现金 + 20,000 Arcus Points
+<!-- watchlist-slug: tweet:2134000937824145558 -->
+- 2026-12-21 | [Twitter] `tweet:2134000937824145558` | [六个月 Beta 累计成交 $29B，11 月永续成交 71% 来自 RWA](https://x.com/arcus_xyz/status/2134000937824145558) | 官方自报六个月累计成交 $29B，已有 85 个永续市场与 260 个现货市场；11 月永续成交中 RWA 占 71%，但未提供独立审计或净收入口径

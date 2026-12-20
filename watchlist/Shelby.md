@@ -187,6 +187,9 @@ updated: 2026-05-11
 <!-- watchlist-slug: discord:1583189968610660392 -->
 - 2026-12-18 | [Discord] `discord:1583189968610660392` | [Shelby Developer Private Beta](https://discord.com/channels/1385014051272265868/1385014051658141770/1583189968610660392) | Private Beta 向开发者社区开放，可自助创建免费账户；含 10 GiB 存储、每月 10 GiB 出站，无需银行卡且无期限，官方明确 Beta 使用不与奖励或空投挂钩
 
+<!-- watchlist-slug: discord:1583602222535544924 -->
+- 2026-12-21 | [Discord] `discord:1583602222535544924` | [shelbynet 已停运，旧应用需迁移到 Private Beta](https://discord.com/channels/1385014051272265868/1385014051658141770/1583602222535544924) | shelbynet 不再接受请求，旧数据不会自动迁移；开发者需在 Console 获取 Beta 凭据与 bucket，重新上传并按 Quickstart 迁移
+
 ## 相关
 
 - [[Web3项目研究]]
