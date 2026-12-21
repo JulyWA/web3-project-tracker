@@ -676,6 +676,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2134106446774374636 -->
 - 2026-12-21 | [Twitter] `tweet:2134106446774374636` | [x402 收款教程：在 Arc 接收 USDC 或 EURC](https://x.com/arc/status/2134106446774374636) | 官方教程说明 x402 按次付费、facilitator 对接、USDC/EURC 支持范围与账户制计费适用场景
 
+<!-- watchlist-slug: tweet:2135103019628790253 -->
+- 2026-12-22 | [Twitter] `tweet:2135103019628790253` | [Nest 在 Arc 上线 8 个 RWA vault，可存入 USDC 获取 vault token](https://x.com/arc/status/2135103019628790253) | Nest 官方显示 Arc 提供最高 11.5% 可变 APY，本金存在损失风险；参与前需比较资产、TVL、赎回流动性与合约风险。
+
 ## 相关
 
 - [[Web3项目研究]]

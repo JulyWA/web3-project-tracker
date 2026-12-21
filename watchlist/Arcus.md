@@ -149,3 +149,6 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 - 2026-12-21 | [Twitter] `tweet:2133953423527813268` | [Real World Rewards 交易赛补全截止时间](https://x.com/arcus_xyz/status/2133953423527813268) | 活动截止 2026-12-21 23:59 UTC（新加坡时间 12-22 07:59），奖池 $20,000 现金 + 20,000 Arcus Points
 <!-- watchlist-slug: tweet:2134000937824145558 -->
 - 2026-12-21 | [Twitter] `tweet:2134000937824145558` | [六个月 Beta 累计成交 $29B，11 月永续成交 71% 来自 RWA](https://x.com/arcus_xyz/status/2134000937824145558) | 官方自报六个月累计成交 $29B，已有 85 个永续市场与 260 个现货市场；11 月永续成交中 RWA 占 71%，但未提供独立审计或净收入口径
+
+<!-- watchlist-slug: tweet:2134921822026293293 -->
+- 2026-12-22 | [Twitter] `tweet:2134921822026293293` | [Real World Rewards 结束](https://x.com/arcus_xyz/status/2134921822026293293) | 官方写明活动于 2026-12-21 23:59 UTC 结束，进入最后数小时。
