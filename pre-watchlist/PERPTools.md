@@ -29,6 +29,13 @@ PERPTools 整合 AI 交易 agent + perp DEX + prediction markets，依托 DEXToo
 
 ## 4. 每周跟踪记录
 
+### 2026-12-21
+<!-- watchlist-slug: product:perptools:layerzero-atlas-live -->
+- PERPTools 官方 App 当前运行配置已启用 LayerZero ATLAS 永续路由并标记为 `live`，官网还提供迁移开关；LayerZero 此前的首日场所公告也将 PERPTools 列为 ATLAS 场所。[官方 App](https://app.perptools.ai/) · [LayerZero 公告](https://www.layerzero.org/blog/atlas-day-one-venues)
+- 官方 Docs 仍以 Orderly 为撮合与结算层，尚未同步说明统一账户、保证金与现货资金的边界。因此本周只确认 App 已切到 ATLAS 运行态，统一账户细则仍待官方文档同步。
+- 判断：维持 P1。`$TOOLS` 仍只有 Q4 2026 TGE 目标，Tokenomics 未发布；先核对统一账户的资金隔离与提现规则，不新增资金或脚本投入。
+- 数据质量：探测可用率 50%，博客、Telegram、Discord 未配置；本周官方 X 抓取后端均不可用，且 App 与 Docs 描述不一致。
+
 ### 2026-12-14
 <!-- watchlist-slug: activity:perptools:referral-commission-program -->
 - 官方 12 月 7 日上线推荐佣金计划：用户创建推荐链接并分享给交易者，可按推荐网络产生的交易活动获得佣金；官方帖未写截止日期、佣金比例或资格门槛。[推荐计划](https://x.com/PERPTools/status/2129942017199550721)

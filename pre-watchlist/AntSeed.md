@@ -29,6 +29,12 @@ AntSeed：68.2/100，中风险。已发币，但官方每周四仍开放付费 A
 
 ## 4. 每周跟踪记录
 
+### 2026-12-21
+- 官方 GitHub 于 12 月 16–19 日发布多次 Desktop、CLI 与网络修复；其中新增的 stake-backed usage points policy 只是未部署、默认关闭的合约代码，官方明确声明本次变更不上线也不启用，不能当作新的奖励规则。[Release](https://github.com/Antseed/antseed/releases/tag/v0.2.116) · [Changelog](https://github.com/Antseed/antseed/blob/main/CHANGELOG.md)
+- 原生博客最新仍是 12 月 12 日已记录的 Colony Phase 1；买家付费请求产生积分、每周四领取 ANTS 的机制维持不变。
+- 判断：维持 P1。只在已有真实 AI 推理需求或闲置 Mac 算力时试跑，不因版本更新新增无需求消费。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；本周官方 X 抓取后端均不可用。
+
 ### 2026-12-14
 <!-- watchlist-slug: blog:/blog/antseed-colony-phase-1 -->
 - 官方于 12 月 12 日上线 Antseed Colony Phase 1：Mac 可加入 Colony 池，运行开放模型并处理来自买家的加密请求；12 月 13 日又推广可直接下载的 Antseed Desktop。[Colony Phase 1](https://antseed.com/blog/antseed-colony-phase-1/) · [Desktop 公告](https://x.com/AntSeed/status/2132143552608297279)

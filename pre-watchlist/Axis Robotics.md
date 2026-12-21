@@ -29,6 +29,11 @@ Hack VC 领投 $12M 种子（顶级机构+顶级金额+Nomad/Pi 跟投）是本�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-21
+- 官网博客最新内容仍为 12 月 13 日的 LLM 规划层与 System 0 架构文章；12 月 14 日后未见新的 waitlist、任务入口、奖励比例或产品阶段变化，现有 Hub 直接发放 AXIS 的规则不变。
+- 判断：维持 P1。仍按单任务实际耗时与 AXIS 收益评估是否投入，本周没有扩量依据。
+- 数据质量：探测可用率 67%，官网、官推、博客和 GitHub 正常；本周官方 X 抓取后端均不可用，官网侧未发现新增信号。
+
 ### 2026-12-14
 <!-- watchlist-slug: blog:/blogs/blog/the-frontier-labs-are-building-the-llm-the-brain -->
 - 官方 12 月 13 日发布新架构文章，确认 Axis 以 LLM 作为规划层，并自建可复用机器人技能、System 0 物理控制和评估层；System 0 在一个测试中把运动跟踪误差从约 6–7 mm 降至 1–2 mm，但官方注明结果仅适用于该测试环境，I2RT 实机任务仍在评估。[架构文章](https://axisrobotics.ai/blogs/blog/the-frontier-labs-are-building-the-llm-the-brain) · [System 0 说明](https://axisrobotics.ai/blogs/product/what-system-0-does-in-sim-to-real-transfer)

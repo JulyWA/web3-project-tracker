@@ -29,6 +29,13 @@ Global MPC 是面向矿业资产的数据、验证与链上登记 RWA 基础设�
 
 ## 4. 每周跟踪记录
 
+### 2026-12-21
+<!-- watchlist-slug: token:global-mpc:tokenomics-announcement -->
+- 官方 Whitepaper v1.9.0 于 12 月 16 日公开完整 tokenomics：总供应 10,000,000,000 MPC，Community & Ecosystem 占 40%，其中单列 5% Community Participation Rewards；TGE 初始流通 13.5%，并列明团队、投资者、金库等分配的 cliff 与线性释放安排。[Tokenomics](https://www.globalmpc.tech/docs/token/tokenomics)
+- 文档仍未公布 TGE 日期，也未建立 MPC Unity 签到、Crew 或 Ambassador 记录与 `$MPC` 分配之间的兑换关系；因此 Allocation 公开提高了规则透明度，但不形成新的领取或投资窗口。
+- 判断：维持 P1。Ambassador Phase 2 的升级候选判断不变，是否投入人工资源仍等待 July 决定；本周不新增资金。
+- 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；本周官方 X 抓取后端均不可用，tokenomics 以官网原件复核。
+
 ### 2026-12-14
 - Ambassador Program Phase 2 将于 12 月 15 日启动，奖励池为 1,000 USDT；该活动及注册入口已在 12 月 7 日记录，本周的倒计时属于同一活动的后续进展，不重复作为新信号。[启动倒计时](https://x.com/MPC_RWA_Global/status/2132241657806602304)
 - 官方本周再次确认 $MPC 尚未发行，任何当前流通的“官方代币”均为未授权；尚未公布 TGE 日期、空投资格或 Credit 到代币的转换关系。[Token 状态](https://x.com/MPC_RWA_Global/status/2131019443916705955)
