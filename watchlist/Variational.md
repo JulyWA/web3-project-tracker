@@ -296,3 +296,6 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 
 <!-- watchlist-slug: tweet:2135362523629252722 -->
 - 2026-12-23 | [Twitter] `tweet:2135362523629252722` | [Circle 承诺 3 亿美元战略合作，Omni 将迁移至 Arc](https://x.com/variational_io/status/2135362523629252722) | Circle 的 3 亿美元承诺包含 1 亿美元 Series B 投资，预计为 Arc 带来超过 2 亿美元 USDC 存款；新账户未来数周开始迁移，存量迁移流程待公布。
+
+<!-- watchlist-slug: tweet:2135876514046718255 -->
+- 2026-12-24 | [Twitter] `tweet:2135876514046718255` | [Circle/Arc 合作 FAQs：三阶段迁移与 1 亿美元融资口径](https://x.com/variational_io/status/2135876514046718255) | Omni 将分三阶段趋向仅部署在 Arc，现存仓位迁移无需平仓；Circle 的 1 亿美元投资不包含在 11 月 1.1 亿美元融资中，机构交易合资产品预计 2027 年披露更多细节
