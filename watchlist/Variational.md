@@ -299,3 +299,6 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 
 <!-- watchlist-slug: tweet:2135876514046718255 -->
 - 2026-12-24 | [Twitter] `tweet:2135876514046718255` | [Circle/Arc 合作 FAQs：三阶段迁移与 1 亿美元融资口径](https://x.com/variational_io/status/2135876514046718255) | Omni 将分三阶段趋向仅部署在 Arc，现存仓位迁移无需平仓；Circle 的 1 亿美元投资不包含在 11 月 1.1 亿美元融资中，机构交易合资产品预计 2027 年披露更多细节
+
+<!-- watchlist-slug: tweet:2136226676518363566 -->
+- 2026-12-25 | [Twitter/Discord] `tweet:2136226676518363566` | [VAR 将于 2027-01-20 在 Arc 分发，Genesis 32% 按 Points 分配](https://x.com/variational_io/status/2136226676518363566) | VAR 将作为 Variational Protocol 应用生态代币；总量 1B，Genesis 32% 按 Points 空投并在 TGE 全解锁，注册截止 2027-02-27 00:00 UTC。

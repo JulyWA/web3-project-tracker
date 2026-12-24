@@ -152,3 +152,6 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 
 <!-- watchlist-slug: tweet:2134921822026293293 -->
 - 2026-12-22 | [Twitter] `tweet:2134921822026293293` | [Real World Rewards 结束](https://x.com/arcus_xyz/status/2134921822026293293) | 官方写明活动于 2026-12-21 23:59 UTC 结束，进入最后数小时。
+
+<!-- watchlist-slug: discord:1585523193970688072 -->
+- 2026-12-25 | [Discord] `discord:1585523193970688072` | [取消订单机制变更预计 2026-12-28 上线主网](https://discord.com/channels/1499372212585627739/1499427697003204809/1585523193970688072) | IOC/FOK 将不可撤单，GTT/GTC 在 speed bump 期间的取消可能无法阻止撮合；变更已上线测试网，预计 2026-12-28 22:00 UTC 上线主网。

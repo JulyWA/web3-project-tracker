@@ -372,6 +372,9 @@ Dragonfly 和 Electric Capital 都是加密原生一线/强二线机构，对 De
 <!-- watchlist-slug: discord:1584627060381327513 -->
 - 2026-12-22 | [Discord] `discord:1584627060381327513` | [Hibachi 宣布转向机构交易场所](https://discord.com/channels/1255984162004013066/1278139081603153940/1584627060381327513) | 项目方称将升级账户访问、资金、连接与交易基础设施；现有用户与集成方应等待并核对具体迁移条款。
 
+<!-- watchlist-slug: tweet:2136153741778735349 -->
+- 2026-12-25 | [Twitter] `tweet:2136153741778735349` | [API v2 在 staging 对受邀伙伴上线](https://x.com/hibachi_xyz/status/2136153741778735349) | 面向受邀伙伴提供统一 REST/WebSocket 接口、简化认证和按序实时状态；公开入口与正式上线日期未公布。
+
 ## 相关
 
 - [[Web3项目研究]]
