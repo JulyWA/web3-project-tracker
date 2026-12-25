@@ -1,5 +1,5 @@
 ---
-status: pre-watchlist
+status: paused
 created: 2026-11-23
 ---
 
@@ -55,3 +55,5 @@ Global MPC 是面向矿业资产的数据、验证与链上登记 RWA 基础设�
 - Global MPC 支持的 Real World Mining Hackathon 于 12 月 1 日截止报名，但决赛地点在乌兰巴托且属于线下活动，按既定硬过滤不进入周报推送。
 - 判断：维持 P2。MPC Unity 的签到与 quests 仍可零资金参与，但 Crew 与 `$MPC` 的分配关系仍未确认，暂不升级或投入资金。
 - 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；官网与官推正常。
+
+| 2026-12-25 | 转蹲守 | paused | 随 Web3 项目研究暂缓，暂停跟踪（W52 复盘确认）。 |

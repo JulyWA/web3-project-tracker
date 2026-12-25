@@ -1,5 +1,5 @@
 ---
-status: pre-watchlist
+status: paused
 created: 2026-12-14
 ---
 
@@ -37,3 +37,5 @@ Vanta：64.7/100，高风险。YZi Labs 投资，金额未披露。官方文档�
 - 官方 Docs 明确 Vanta Points 将作为未来原生代币分配的重要依据，但最终兑换、TGE 与资格规则未定；现有产品反馈奖励窗口持续至 2027-01-08。[Points 说明](https://trade.vanta.exchange/docs/core-concepts/know-vanta)
 - 判断：达到升级候选。当前同时存在即时积分赛季与有明确招募截止日的内容活动，需 July 决定是否升级正式 Watchlist；风险在于积分无固定代币承诺、禁止刷量与多账户，且团队实名与独立审计仍未核实。
 - 数据质量：探测可用率 33%，博客、GitHub、Telegram、Discord 未配置；本周官方 X 抓取后端不可用，活动以官方 Telegram 与公告页复核。
+
+| 2026-12-25 | 转蹲守 | paused | 随 Web3 项目研究暂缓，暂停跟踪（W52 复盘确认）。 |
