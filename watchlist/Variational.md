@@ -302,3 +302,6 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 
 <!-- watchlist-slug: tweet:2136226676518363566 -->
 - 2026-12-25 | [Twitter/Discord] `tweet:2136226676518363566` | [VAR 将于 2027-01-20 在 Arc 分发，Genesis 32% 按 Points 分配](https://x.com/variational_io/status/2136226676518363566) | VAR 将作为 Variational Protocol 应用生态代币；总量 1B，Genesis 32% 按 Points 空投并在 TGE 全解锁，注册截止 2027-02-27 00:00 UTC。
+
+<!-- watchlist-slug: tweet:2136256022213964030 -->
+- 2026-12-28 | [Discord] `tweet:2136256022213964030` | [Omni Points 第 54 周发放 150,000 积分](https://x.com/variational_io/status/2136256022213964030) | 第 54 周向 24,872 个账户发放 150,000 积分；较第 53 周 25,316 个账户减少 444 个。公告未披露新的资格、兑换、空投或代币规则。
