@@ -305,3 +305,6 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 
 <!-- watchlist-slug: tweet:2136256022213964030 -->
 - 2026-12-28 | [Discord] `tweet:2136256022213964030` | [Omni Points 第 54 周发放 150,000 积分](https://x.com/variational_io/status/2136256022213964030) | 第 54 周向 24,872 个账户发放 150,000 积分；较第 53 周 25,316 个账户减少 444 个。公告未披露新的资格、兑换、空投或代币规则。
+
+<!-- watchlist-slug: tweet:2137617601954193623 -->
+- 2026-12-29 | [Twitter/Discord] `tweet:2137617601954193623` | [Omni 测试网新账户已迁移到 Arc](https://x.com/variational_io/status/2137617601954193623) | 新账户可由 Variational 测试网创建并在 Arc 等测试网充值 test USDC；主网迁移将在未来数日扩大到新账户，现有账户暂不受影响。
