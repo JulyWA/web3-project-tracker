@@ -29,6 +29,11 @@ PERPTools 整合 AI 交易 agent + perp DEX + prediction markets，依托 DEXToo
 
 ## 4. 每周跟踪记录
 
+### 2026-12-28
+- 官方 Docs 仍只写明 `$TOOLS` TGE 目标为 Q4 2026，tokenomics 论文、具体日期、快照及分配比例均未发布；相关页面最后更新日期仍为 2026-11-11，官方 GitHub 也没有近 7 天更新。[代币说明](https://docs.perptools.ai/docs/tools-token/overview) · [分配说明](https://docs.perptools.ai/docs/tools-token/distribution)
+- 距离 Q4 目标结束仅剩 3 天，但官方没有给出新的参与窗口或领取规则。判断：维持 P1，继续等待具体 TGE 与 tokenomics 口径，暂不新增资金或脚本投入。
+- 数据质量：探测可用率 50%；本轮可读取官网与 Docs。官方 X 直接抓取返回 429，搜索引擎也未索引到近 7 天帖子，X 侧覆盖不完整。
+
 ### 2026-12-21
 <!-- watchlist-slug: product:perptools:layerzero-atlas-live -->
 - PERPTools 官方 App 当前运行配置已启用 LayerZero ATLAS 永续路由并标记为 `live`，官网还提供迁移开关；LayerZero 此前的首日场所公告也将 PERPTools 列为 ATLAS 场所。[官方 App](https://app.perptools.ai/) · [LayerZero 公告](https://www.layerzero.org/blog/atlas-day-one-venues)
