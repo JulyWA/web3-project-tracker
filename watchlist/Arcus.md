@@ -158,3 +158,6 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 
 <!-- watchlist-slug: tweet:2136718659456528562 -->
 - 2026-12-28 | [Twitter] `tweet:2136718659456528562` | [2027 路线图披露 User Vaults：ALP Beta 尚未开放](https://x.com/arcus_xyz/status/2136718659456528562) | 官方视频披露 ALP 用户 Vault：资金进入流动性池、Vault 份额拟支持转让并兼容 DeFi，按交易表现获得被动收益；后续计划允许用户自建和管理 Vault 并收取业绩费。Beta upcoming，未披露报名入口、日期、门槛、收益率或代币激励。
+
+<!-- watchlist-slug: discord:1587386012621869147 -->
+- 2026-12-30 | [Discord] `discord:1587386012621869147` | [股票代币抵押借 USDG 功能上线](https://arcus.xyz/blog/borrow-against-your-stock-tokens-on-arcus-now-powered-by-morpho) | 可在 Arcus 上以股票代币作为抵押借入 USDG，由 Morpho 提供借贷支持；需核对资产范围、抵押率、利率与清算规则。
