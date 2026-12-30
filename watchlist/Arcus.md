@@ -161,3 +161,8 @@ dYdX 团队+Robinhood 分发，官方已确认未来 token，现货零费+perps 
 
 <!-- watchlist-slug: discord:1587386012621869147 -->
 - 2026-12-30 | [Discord] `discord:1587386012621869147` | [股票代币抵押借 USDG 功能上线](https://arcus.xyz/blog/borrow-against-your-stock-tokens-on-arcus-now-powered-by-morpho) | 可在 Arcus 上以股票代币作为抵押借入 USDG，由 Morpho 提供借贷支持；需核对资产范围、抵押率、利率与清算规则。
+
+<!-- watchlist-slug: tweet:2138365218170536091 -->
+- 2026-12-31 | [Twitter] `tweet:2138365218170536091` | [Season 1 Week 13 积分已完成发放](https://x.com/arcus_xyz/status/2138365218170536091) | 本周期发放 250,000 points，其中 RWA Trading Competition 优胜者获得 20,000 points；积分与排名可在官方奖励页核对，项目持续期间每周三 3 PM ET 发放 250K points。
+<!-- watchlist-slug: discord:1587924218966843484 -->
+- 2026-12-31 | [Discord] `discord:1587924218966843484` | [Season 1 Week 13 积分已完成发放](https://discord.com/channels/1499372212585627739/1499427697003204809/1587924218966843484) | 官方公告同步 Week 13 发放 250,000 points，RWA Trading Competition 发放 20,000 points，并指向官方积分与排名页面。

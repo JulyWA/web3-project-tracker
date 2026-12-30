@@ -679,6 +679,9 @@ updated: 2026-09-24
 <!-- watchlist-slug: tweet:2135103019628790253 -->
 - 2026-12-22 | [Twitter] `tweet:2135103019628790253` | [Nest 在 Arc 上线 8 个 RWA vault，可存入 USDC 获取 vault token](https://x.com/arc/status/2135103019628790253) | Nest 官方显示 Arc 提供最高 11.5% 可变 APY，本金存在损失风险；参与前需比较资产、TVL、赎回流动性与合约风险。
 
+<!-- watchlist-slug: tweet:2138362578606907566 -->
+- 2026-12-31 | [Twitter] `tweet:2138362578606907566` | [Ledger 可通过 Morpho 将 USDC 投入 Arc](https://x.com/arc/status/2138362578606907566) | Arc 转推 Ledger 说明：用户可在 Ledger Wallet 内经由 Morpho 将 USDC 投入 Arc，交易由 Ledger signer 确认，Galaxy 策展、Morpho 执行；APY、锁定期及奖励条件未披露。
+
 ## 相关
 
 - [[Web3项目研究]]
