@@ -308,3 +308,6 @@ Omni Points 赛季继续按计划运行：每周约 15 万积分，截止不晚�
 
 <!-- watchlist-slug: tweet:2137617601954193623 -->
 - 2026-12-29 | [Twitter/Discord] `tweet:2137617601954193623` | [Omni 测试网新账户已迁移到 Arc](https://x.com/variational_io/status/2137617601954193623) | 新账户可由 Variational 测试网创建并在 Arc 等测试网充值 test USDC；主网迁移将在未来数日扩大到新账户，现有账户暂不受影响。
+
+<!-- watchlist-slug: discord:1588020345212899390 -->
+- 2027-01-01 | [Discord] `discord:1588020345212899390` | [Omni 新账户已切至 Arc，现有账户暂不受影响](https://discord.com/channels/1196857788220067943/1196907421575164015/1588020345212899390) | 新开 Omni 账户会直接创建在 Arc，可从 Arc、Arbitrum、Ethereum 和 Base 存入 USDC；现有账户在本阶段无需迁移，下一阶段再开放存款与仓位迁移。
